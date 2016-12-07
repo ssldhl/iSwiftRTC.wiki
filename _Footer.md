@@ -1,0 +1,1 @@
+Licensed under [GNU GPL v3.0](https://www.gnu.org/licenses/gpl-3.0-standalone.html) ![GNU GPL 3.0 License](https://www.gnu.org/graphics/gplv3-127x51.png)
